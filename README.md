@@ -21,7 +21,7 @@ I’m a student at the University of Delaware interested in how financial firms 
 | Python | 3 |
 | Data visualization | 2 |
 | Machine learning | 2 |
-| Presenting to a team | 4 |
+| Presenting to a team | 3 |
 
 ## My projects
 
