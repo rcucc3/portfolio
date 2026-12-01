@@ -1,4 +1,4 @@
-# Hi, I'm (Ryan Cuccuini) 👋
+# Hi, I'm Ryan Cuccuini 👋
 
 **Finance & FinTech student · Future data analyst**
 
@@ -18,7 +18,7 @@ I’m a student at the University of Delaware interested in how financial firms 
 | Skill | My level (1–5) |
 | --- | --- |
 | Excel | 4 |
-| Python | 4 |
+| Python | 3 |
 | Data visualization | 2 |
 | Machine learning | 2 |
 | Presenting to a team | 4 |
