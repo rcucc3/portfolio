@@ -30,4 +30,4 @@ I’m a student at the University of Delaware interested in how financial firms 
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: https://www.linkedin.com/in/ryan-cuccuini/
