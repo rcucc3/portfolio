@@ -3,7 +3,8 @@
 **(Finance & FinTech) student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/08161ee2-030e-440d-b5cc-346840db7227" />
+
 
 ## About me
 
