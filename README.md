@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm (Ryan Cuccuini) 👋
 
-**(Your major) student · Future data analyst**
+**(Finance & FinTech) student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I’m a student at the University of Delaware interested in how financial firms use data to make decisions. Ive built independent projects including a ML SPY algorithm, an Investment Reconcilation Dashboard, and a Risk Analytics Platform. I’d like to bring these skills into a career in finance. 
 
 ## My skills
 
@@ -16,11 +16,11 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
+| Excel | 4 |
+| Python | 4 |
 | Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Machine learning | 2 |
+| Presenting to a team | 4 |
 
 ## My projects
 
