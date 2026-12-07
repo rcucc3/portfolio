@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ryan Cuccuini’s finance and data analytics portfolio, featuring work in portfolio risk, investment operations, and systematic trading.">
+  <title>Ryan Cuccuini | Finance &amp; Data Analytics</title>
+  <style>
+    :root {
+      --paper: #f7f8f4;
+      --surface: #ffffff;
+      --ink: #182f35;
+      --muted: #4e6468;
+      --accent: #25675d;
+      --line: #cedad4;
+      --tint: #e9f1eb;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 var(--sans);
+    }
+
+    a { color: var(--accent); }
+
+    a:focus-visible {
+      outline: 3px solid #ba7420;
+      outline-offset: 5px;
+    }
+
+    h1, h2, h3, p, ul { margin: 0; }
+
+    .wrap {
+      width: min(100% - 2.5rem, 64rem);
+      margin-inline: auto;
+    }
+
+    .hero {
+      background: #193b40;
+      color: #fff;
+      border-bottom: 5px solid #abc8b5;
+    }
+
+    .hero-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-block: clamp(2.5rem, 7vw, 5rem);
+    }
+
+    h1, h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: clamp(2.6rem, 7vw, 5.4rem);
+      letter-spacing: -0.055em;
+    }
+
+    .headline {
+      margin-top: 0.8rem;
+      color: #d1e5d9;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+    }
+
+    .portrait {
+      width: clamp(6rem, 14vw, 9rem);
+      aspect-ratio: 1;
+      flex: none;
+      border: 3px solid #b8d2c2;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    .section {
+      display: grid;
+      grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr);
+      gap: 2rem;
+      padding-block: clamp(2rem, 5vw, 3.5rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    h2 {
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.1rem; line-height: 1.4; }
+
+    .intro { font-size: 1.12rem; }
+    .entry + .entry { margin-top: 1.75rem; }
+
+    .meta {
+      margin: 0.2rem 0 0.55rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .details { padding-left: 1.2rem; }
+    .details li + li { margin-top: 0.35rem; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      padding: 0.2rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 2rem;
+      background: var(--tint);
+      font-size: 0.91rem;
+    }
+
+    .subhead { margin: 1.4rem 0 0.4rem; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.35rem;
+      border: 1px solid var(--line);
+      border-radius: 0.6rem;
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .card:hover, .card:focus-visible {
+      border-color: var(--accent);
+      background: var(--tint);
+    }
+
+    .arrow { color: var(--accent); font-size: 1.25rem; }
+    .contact { border-bottom: 0; }
+
+    .contact a {
+      justify-self: start;
+      align-self: center;
+      font-weight: 600;
+      text-underline-offset: 0.25em;
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 42rem) {
+      .hero-inner { gap: 1rem; }
+      .section { grid-template-columns: 1fr; gap: 1rem; }
+      .projects { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 30rem) {
+      .hero-inner { flex-direction: column-reverse; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>Ryan Cuccuini</h1>
+        <p class="headline">Finance &amp; FinTech student focused on data analytics</p>
+      </div>
+      <img class="portrait"
+           src="https://github.com/user-attachments/assets/08161ee2-030e-440d-b5cc-346840db7227"
+           alt="Ryan Cuccuini" width="144" height="144">
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="section" aria-labelledby="about">
+      <h2 id="about">About me</h2>
+      <p class="intro">I study Finance and FinTech at the University of Delaware. I use Python and Excel to answer questions about investments, from how a portfolio responds to stress to why two trading records disagree. During my wealth management internship, I saw how research on portfolios and business valuations supports decisions in client meetings.</p>
+    </section>
+
+    <section class="section" aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <div>
+        <article class="entry">
+          <h3>Schwartz Financial Services</h3>
+          <p class="meta">Financial Planning &amp; Wealth Management Intern · June–August 2026</p>
+          <ul class="details">
+            <li>Supported the principal advisor, who served more than 200 client relationships and managed over $150 million in assets.</li>
+            <li>Prepared investment, retirement, tax, estate, insurance, and business-owner planning materials for more than 10 client meetings.</li>
+            <li>Researched portfolios, business valuations, and succession plans to support asset allocation and buy-sell planning.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <h3>R&amp;S Driveway Detailing</h3>
+          <p class="meta">Co-Founder &amp; Operator · May 2026–Present</p>
+          <ul class="details">
+            <li>Co-founded a mobile detailing business that generated approximately $10,000 in revenue. Developed eight service packages and set pricing.</li>
+            <li>Built the website and quote process. Managed customer acquisition, scheduling, payments, inventory, and service delivery.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <h3>Affinity Wealth Management CRM Project</h3>
+          <p class="meta">Team Member · October–December 2024</p>
+          <p>Evaluated CRM platforms and presented a recommendation based on client needs, marketing capabilities, workflow, and scalability.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <div>
+        <h3>University of Delaware</h3>
+        <p class="meta">Lerner College of Business &amp; Economics · Expected May 2028</p>
+        <p>Bachelor of Science in Finance and FinTech</p>
+        <p>Cumulative GPA 3.5 · Dean’s List, Fall 2025 and Spring 2026</p>
+        <p class="subhead"><strong>Leadership &amp; activities</strong></p>
+        <ul class="details">
+          <li>Alpha Sigma Phi · VP of Alumni and Family Relations, previously Community Service Director</li>
+          <li>Sales Club · Founding Member</li>
+          <li>Blue Hen Data Analytics Club · Member</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <div>
+        <ul class="tags" aria-label="Technical skills">
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Excel</li>
+          <li>PivotTables</li>
+          <li>XLOOKUP &amp; VLOOKUP</li>
+          <li>Dashboards</li>
+          <li>pandas</li>
+          <li>NumPy</li>
+          <li>SciPy</li>
+          <li>Streamlit</li>
+          <li>Plotly</li>
+          <li>scikit-learn</li>
+          <li>PowerPoint</li>
+        </ul>
+
+        <h3 class="subhead">Certifications &amp; training</h3>
+        <ul class="details">
+          <li>Bloomberg Market Concepts</li>
+          <li>HackerRank SQL (Basic)</li>
+          <li>Python &amp; Statistics for Financial Analysis · Coursera</li>
+          <li>Google Machine Learning Crash Course · Completed badges in linear regression, logistic regression, and classification</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projects">
+      <h2 id="projects">My projects</h2>
+      <div>
+        <div class="projects">
+          <a class="card" href="projects/project-1.html">
+            My first project <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card" href="projects/project-2.html">
+            My second project <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <h3 class="subhead">Portfolio Risk Analytics Platform</h3>
+        <p>Built a Python dashboard to analyze risk and performance for a $1 million sample portfolio of seven ETFs using more than 11 years of data. Validated the calculations with 545 automated tests.</p>
+
+        <h3 class="subhead">Investment Operations Reconciliation &amp; Exception Dashboard</h3>
+        <p>Built a Python engine to compare trades, positions, and cash across roughly 160 simulated records. Introduced 18 test exceptions and created a nine-tab Excel report and Streamlit dashboard to prioritize discrepancies.</p>
+
+        <h3 class="subhead">Algorithmic Trading &amp; ML Project</h3>
+        <p>Backtested six systematic and machine learning strategies across more than 15 years of SPY data. Compared returns, volatility, Sharpe ratios, and maximum drawdowns against a buy-and-hold benchmark.</p>
+      </div>
+    </section>
+
+    <section class="section contact" aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <a href="https://www.linkedin.com/in/ryan-cuccuini">linkedin.com/in/ryan-cuccuini</a>
+    </section>
+  </main>
+</body>
+</html>
