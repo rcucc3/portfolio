@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Predicting Which Customers Will Leave</title>
+  <style>
+    :root {
+      --paper: #f7f8f4;
+      --surface: #ffffff;
+      --ink: #182f35;
+      --muted: #4e6468;
+      --accent: #25675d;
+      --line: #cedad4;
+      --tint: #e9f1eb;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 var(--sans);
+    }
+
+    h1, h2, p, ul { margin: 0; }
+
+    .wrap {
+      width: min(100% - 2.5rem, 64rem);
+      margin-inline: auto;
+    }
+
+    .hero {
+      background: #193b40;
+      color: #fff;
+      border-bottom: 5px solid #abc8b5;
+    }
+
+    .hero-inner {
+      padding-block: clamp(2.5rem, 7vw, 5rem);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #d1e5d9;
+      font-weight: 600;
+      text-underline-offset: 0.25em;
+    }
+
+    .back-link:hover { color: #fff; }
+
+    .back-link:focus-visible {
+      outline: 3px solid #ba7420;
+      outline-offset: 5px;
+    }
+
+    h1, h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    h1 {
+      max-width: 18ch;
+      font-size: clamp(2.6rem, 7vw, 5.4rem);
+      letter-spacing: -0.055em;
+      text-wrap: balance;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      padding-block: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .card {
+      padding: 1.35rem;
+      border: 1px solid var(--line);
+      border-radius: 0.6rem;
+      background: var(--surface);
+    }
+
+    h2 {
+      margin-bottom: 0.75rem;
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      letter-spacing: -0.035em;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      padding: 0.2rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 2rem;
+      background: var(--tint);
+      font-size: 0.91rem;
+    }
+
+    @media (max-width: 42rem) {
+      .project-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <a class="back-link" href="../index.html">← Back to my portfolio</a>
+      <h1>Predicting Which Customers Will Leave</h1>
+    </div>
+  </header>
+
+  <main class="wrap project-grid">
+    <section class="card">
+      <h2>The business question</h2>
+      <p>Which SignalBay Wireless customers are likely to cancel?</p>
+    </section>
+
+    <section class="card">
+      <h2>The data</h2>
+      <p>2,400 practice customers with their contract, monthly charge and support calls.</p>
+    </section>
+
+    <section class="card">
+      <h2>What I did</h2>
+      <p>I trained a decision tree in Python to sort customers into “stay” and “leave”.</p>
+    </section>
+
+    <section class="card">
+      <h2>What I found</h2>
+      <p>Customers on month-to-month contracts who call support often are the most likely to leave.</p>
+    </section>
+
+    <section class="card">
+      <h2>Why it matters</h2>
+      <p>The company can call these customers first and fix their problems before they cancel.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tools</h2>
+      <ul class="tags">
+        <li>Python</li>
+        <li>pandas</li>
+        <li>scikit-learn</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
